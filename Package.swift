@@ -34,7 +34,7 @@ let package = Package(
         // Targets can depend on other targets in this package, and on products in packages this package depends on.
         .binaryTarget(
             name: "AcousticMobilePush",
-            url: "https://github.com/go-acoustic/Acoustic-Mobile-Push-iOS/releases/download/3.10.20/AcousticMobilePush_XCFramework_Debug.zip",
-            checksum: "cca107df1030f261407bbef15b7d3071fbecae9c80b6b7a5c0af93c9f300e510"),
+            url: "https://github.com/go-acoustic/Acoustic-Mobile-Push-iOS/releases/download/3.10.21/AcousticMobilePush_XCFramework_Debug.zip",
+            checksum: "2125d708316664500b461f20ac72a7bd24143265922369123444de130aa5972c"),
     ]
 )
